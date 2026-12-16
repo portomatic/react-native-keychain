@@ -161,7 +161,7 @@ jobs:
             android-native-results.txt
   build-ios:
     name: Build and Test iOS
-    runs-on: macos-latest
+    runs-on: macarm-macos-26
 
     steps:
       - name: Checkout
